@@ -34,11 +34,35 @@ The project uses try-except blocks to handle common API errors, including:
 
 ## Installation
 
-Install the required Python library:
+
+## Installation
+
+1. Clone the repository:
 
 ```bash
-pip install requests
+git clone https://github.com/gomsvme/python-api-client.git
 ```
+
+2. Navigate to the project folder:
+
+```bash
+cd python-api-client
+```
+
+3. Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## How to Run
+
+Run the application using:
+
+```bash
+python main.py
+```
+
 
 ## How to Run
 
